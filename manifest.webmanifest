@@ -1,0 +1,14 @@
+{
+  "name": "ClockCrest — Time & Date Tools",
+  "short_name": "ClockCrest",
+  "description": "Free online clock, timers, alarm, world clock and date calculators.",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#070f24",
+  "theme_color": "#0b1b3f",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/icon-maskable.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}

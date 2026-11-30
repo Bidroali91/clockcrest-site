@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ClockCrest">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1b3f"/>
+      <stop offset="1" stop-color="#16307a"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#g)"/>
+  <circle cx="32" cy="32" r="19" fill="none" stroke="#2f6bff" stroke-width="4"/>
+  <circle cx="32" cy="32" r="19" fill="none" stroke="#37d3f0" stroke-width="4" stroke-dasharray="30 120" stroke-linecap="round" transform="rotate(-90 32 32)"/>
+  <path d="M32 32 L32 19" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M32 32 L43 39 L36 31 Z" fill="#ffffff"/>
+  <circle cx="32" cy="32" r="3.2" fill="#ffffff"/>
+</svg>

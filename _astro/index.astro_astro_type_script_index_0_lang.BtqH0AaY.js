@@ -1,0 +1,1 @@
+import{o as e,s as t}from"./ui.DDFXR7OZ.js";var n=[...document.querySelectorAll(`[data-tz]`)];e(()=>{let e=Date.now();for(let r of n)r.querySelector(`[data-t]`).textContent=t(e,r.dataset.tz)},1e3);
